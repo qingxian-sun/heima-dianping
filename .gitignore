@@ -1,0 +1,29 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Nginx
+nginx-1.18.0/temp/
+nginx-1.18.0/logs/
+
+# Uploaded images
+nginx-1.18.0/html/hmdp/imgs/uploads/
+nginx-1.18.0/html/hmdp/imgs/blogs/
